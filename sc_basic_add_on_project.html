@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Propagation</title>
+    <style>
+      body {
+        background-image: url("https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/736/original/plant_background_4.jpg?1757860933");
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      button {
+        margin: 0 auto;
+        display: block;
+      }
+      h1 {
+        text-align: center;
+        font-family: "Courier New", Courier, monospace;
+      }
+      h2 {
+        text-align: center;
+        font-family: "Courier New", Courier, monospace;
+      }
+      img {
+        max-width: 100%;
+      }
+      p {
+        line-height: 1.5;
+        font-family: "Courier New", Courier, monospace;
+      }
+      a {
+        line-height: 1.5;
+      }
+      button {
+        color: white;
+        background: #0d1a10;
+        border-color: #0d1a10;
+        border-radius: 8px;
+        padding: 15px 15px;
+        font-size: 20px;
+        font-variant: small-caps;
+        margin-bottom: 20px;
+        margin-top: 20px;
+        transition: all 250ms ease-in-out;
+      }
+      footer {
+        text-align: center;
+        color: #091604;
+        padding: 0px 0px 15px 0px;
+      }
+      .container {
+        margin: 20px auto;
+        max-width: 600px;
+        padding: 10px 20px;
+        background-color: rgba(255, 255, 255, 0.5);
+        border-radius: 10px;
+      }
+      .themeButton {
+        color: white;
+        background: #0d1a10;
+        border-color: #0d1a10;
+        border-radius: 8px;
+        padding: 10px 8px;
+        font-size: 15px;
+        margin-top: 20px;
+        transition: all 250ms ease-in-out;
+      }
+      button:hover {
+        background: #dae2ac;
+        color: black;
+        cursor: pointer;
+      }
+      .themeButton:hover {
+        background: white;
+        color: black;
+        cursor: pointer;
+      }
+      .propagation-techniques-picture {
+        border-radius: 15px;
+        transition: all 150ms ease-in-out;
+      }
+      .propagation-techniques-picture:hover {
+        transform: scale(1.1);
+        filter: contrast(70%);
+      }
+      .photo-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-gap: 10px;
+        padding: 20px 0px;
+      }
+      .photo-grid img {
+        width: 100%;
+        border-radius: 8px;
+        transition: all 150ms ease-in-out;
+      }
+      .photo-grid img:hover {
+        transform: scale(1.1);
+      }
+      .dark {
+        background-image: url("https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/722/original/plant_background_1.jpg?1757858150");
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+      .dark .container {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+      .dark a {
+        color: #dae2ac;
+        transition: all 150ms ease-in-out;
+      }
+      .dark a:hover {
+        color: #091604;
+      }
+      .dark h1 {
+        color: #dae2ac;
+      }
+      .dark h2 {
+        color: #dae2ac;
+      }
+      .dark p {
+        color: #dae2ac;
+      }
+      .dark footer {
+        color: #dae2ac;
+      }
+    </style>
+  </head>
+
+  <body>
+    <button class="themeButton">Dark theme</button>
+    <div class="container">
+      <h1>Plant Propagation</h1>
+      <h2>An easy way to make more plants</h2>
+      <a href="https://www.rhs.org.uk/propagation/techniques">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/592/original/plants_4.jpg?1757615843"
+          alt=""
+          class="propagation-techniques-picture"
+        />
+      </a>
+      <div class="photo-grid">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/591/original/propagation_1.jpg?1757615827"
+          alt=""
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/590/original/propagation_2.jpg?1757615815"
+          alt=""
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/589/original/propagation_3.jpg?1757615800"
+          alt=""
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/173/602/original/propagation_4.jpg?1757625209"
+          alt=""
+        />
+      </div>
+      <p>
+        Plant propagation is the process by which new plants grow from various
+        sources, including seeds, cuttings, and other plant parts. Plant
+        propagation can refer to both man-made and natural processes.
+        Propagation typically occurs as a step in the overall cycle of plant
+        growth.
+      </p>
+      <a href="https://en.wikipedia.org/wiki/Plant_propagation"
+        >Read more on Wikipedia</a
+      >
+      <button class="enquiriesButton">Enquire to Purchase Cuttings</button>
+    </div>
+    <footer>Coded by Sharn Perry 🌱</footer>
+    <script>
+      function changeTheme() {
+        let body = document.querySelector("body");
+        if (body.classList.contains("dark")) {
+          body.classList.remove("dark");
+        } else {
+          body.classList.add("dark");
+        }
+      }
+
+      let themeButton = document.querySelector(".themeButton");
+      themeButton.addEventListener("click", changeTheme);
+
+      function enquire() {
+        let plant = prompt("What is your favourite plant? 🌿");
+        let email = prompt("What is your email?");
+        alert("Thank you for your enquiry, we also love a " + plant + " 🌱");
+      }
+
+      let enquiriesButton = document.querySelector(".enquiriesButton");
+      enquiriesButton.addEventListener("click", enquire);
+    </script>
+  </body>
+</html>
